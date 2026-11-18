@@ -12,6 +12,10 @@
 
 Jigmi Basumatary, Neptune Baro, Prakash Joshi, Partha Pratim Mondal. "Scanning single molecule localization microscopy (scanSMLM) for super-resolution volume imaging". *Communications Biology* 6, article 1050 (2023). DOI: [10.1038/s42003-023-05364-2](https://doi.org/10.1038/s42003-023-05364-2). Europe PMC: [PMC10582190](https://europepmc.org/article/PMC/PMC10582190).
 
+## Important
+
+Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
+
 ## Dataset
 
 The values are in `42003_2023_5364_MOESM3_ESM.xlsx` (Supplementary Data 1), sheet "Fig. 3", panel "Fig.3c": columns `current`, `power(p)`, `error(p)`, `voltage`, `focal(f)` and `error(f)` (rows 18-27, ten electrically tunable lens (ETL) settings from 200 to 218 mA and 0.5 to 5 V). The paper describes the figure this way.
@@ -157,7 +161,3 @@ cd rngdetect_replay_kit && python replay.py && octave --no-gui --quiet replay.m
 ```
 
 **Funding stated** (Acknowledgements). "Financial funding from parent institute (Indian Institute of Science) is highly acknowledged."
-
-## Important
-
-Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.

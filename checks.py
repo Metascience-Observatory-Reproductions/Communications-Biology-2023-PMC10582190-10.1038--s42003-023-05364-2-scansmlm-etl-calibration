@@ -60,7 +60,7 @@ print('   decimals as stored:', [len(t.split('.')[1]) for t in txt],
       '(0.6797, 0.6551, 0.119 are 0.67970, 0.65510, 0.11900 with the trailing zeros dropped)')
 # a value that is the printed 5-decimal rounding of a uniform draw: probability 1e-5 per value
 per_window = 1e-5 ** len(txt)
-n_windows = 26489 * 16000          # streams x positions indexed by the screen (screen_run_meta.json)
+n_windows = 26489 * 16000          # streams x positions indexed by the screen (the screen's run record)
 print(f'   chance that ten given uniform draws round to these ten values (assumes each value is a uniform [0,1) draw '
       f'printed to 5 decimals): {per_window:.0e}')
 print(f'   windows the screen searched (26489 streams x 16000 positions): {n_windows:.1e}; expected chance matches ~ {per_window * n_windows:.0e}\n')
